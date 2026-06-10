@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+fastapi-mcp
+langchain-huggingface
+langchain-chroma
+langchain-core
+chromadb
+pydantic
+tqdm
